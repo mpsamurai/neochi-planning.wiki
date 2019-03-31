@@ -1,6 +1,29 @@
+
+
+
+
 # 寝落ち資料
 
+## アプリ一覧
+
+| アプリ名 | リポジトリー | 説明 |
+|--|--|--|
+| clap-detector| | マイクから拍手を検出するアプリ |
+| eye | | カメラから画像を取得してRedisに格納するアプリ|
+| ir-transceiver | | 赤外線の送受信を行うアプリ|
+| brain | | 寝落ちを検出するアプリ |
+| neochi-app | | 寝落ちコントロール用スマホアプリ|
+| cordova-plugin-ml | | neochi-app で機械学習に使うCordovaプラグイン|
+| cordova-plugin-redis| | neochi-app でRedisアクセスに使うCordovaプラグイン |
+| peripheral-controller | | 寝落ちや拍手の検出を受けてデバイスを操作するアプリ |
+| brain-trained-model-uploader | |neochi-appから学習済みモデルを受け取るWebサーバー上で動作するアプリ |
+
+
+
+
+
 ## Redisデータ
+
 
 | キー | フィールド | データ構造|値|備考|
 |--|--|--|--|--|
