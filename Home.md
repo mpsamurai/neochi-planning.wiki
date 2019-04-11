@@ -6,17 +6,17 @@
 
 ## Neochi Solverを構成するアプリ一覧
 
-| アプリ名 | リポジトリー | 説明 |
-|--|--|--|
-| clap-detector| | ラズパイ上で動作する、マイクから音声を取得して拍手を検出するアプリ。Pythonでの作成を予定。|
-| eye | | ラズパイ上で動作する、カメラから画像を取得してRedisに格納するアプリ。Pythonでの作成を予定。|
-| ir-transceiver | |ラズパイ上で動作する、赤外線の送受信を行うアプリ。赤外線リモコンの信号を学習したり、学習した信号を発信したりする。Pythonでの作成を予定。|
-| brain | |ラズパイ上で動作する、eyeからの画像と、neochi-appが生成した学習済みモデルで、リアルタイムで寝落ちを検出するアプリ。neochi-appに対して、機械学習をするための学習アルゴリズムの提供も行う。Pythonでの作成を予定。|
-| peripheral-controller | |ラズパイ上で動作する、寝落ちや拍手の検出を受けてデバイスを操作するアプリ。brainやclap-detectorの検出結果を受けて、ir-transceiverに信号発信させる。Pythonでの作成を予定。|
-| brain-trained-model-uploader | |ラズパイ上のWebサーバー上で動作する、neochi-appから機械学習の学習済みモデルを受け取るWebアプリ。Pythonでの作成を予定。|
-| neochi-app | |スマホ上で動作する、Neochi Solverコントロール用アプリ。eyeからの画像を表示したり、brainからの学習アルゴリズムを用いてeyeからの画像をもとに寝落ち検出のための機械学習をしたり、ir-transceiverと連携して赤外線リモコンの信号を学習したりする。Ionicでの作成を予定。|
-| cordova-plugin-ml | |スマホ上で動作する、neochi-appでの機械学習に使うCordovaプラグイン。Swift、Javaでの作成を予定。|
-| cordova-plugin-redis| |スマホ上で動作する、neochi-appでのRedisアクセスに使うCordovaプラグイン。Swift、Javaでの作成を予定。|
+| アプリ名 | 説明 |
+|--|--|
+| [clap-detector](https://github.com/mpsamurai/clap-detector/)| ラズパイ上で動作する、マイクから音声を取得して拍手を検出するアプリ。Pythonでの作成を予定。|
+| [eye](https://github.com/mpsamurai/eye/)| ラズパイ上で動作する、カメラから画像を取得してRedisに格納するアプリ。Pythonでの作成を予定。|
+| [ir-transceiver](https://github.com/mpsamurai/ir-transceiver/)|ラズパイ上で動作する、赤外線の送受信を行うアプリ。赤外線リモコンの信号を学習したり、学習した信号を発信したりする。Pythonでの作成を予定。|
+| [brain](https://github.com/mpsamurai/brain/)|ラズパイ上で動作する、eyeからの画像と、neochi-appが生成した学習済みモデルで、リアルタイムで寝落ちを検出するアプリ。neochi-appに対して、機械学習をするための学習アルゴリズムの提供も行う。Pythonでの作成を予定。|
+| [peripheral-controller](https://github.com/mpsamurai/peripheral-controller/)|ラズパイ上で動作する、寝落ちや拍手の検出を受けてデバイスを操作するアプリ。brainやclap-detectorの検出結果を受けて、ir-transceiverに信号発信させる。Pythonでの作成を予定。|
+| [brain-trained-model-uploader](https://github.com/mpsamurai/brain-trained-model-uploader/) |ラズパイ上のWebサーバー上で動作する、neochi-appから機械学習の学習済みモデルを受け取るWebアプリ。Pythonでの作成を予定。|
+| [neochi-app](https://github.com/mpsamurai/neochi-app/)|スマホ上で動作する、Neochi Solverコントロール用アプリ。eyeからの画像を表示したり、brainからの学習アルゴリズムを用いてeyeからの画像をもとに寝落ち検出のための機械学習をしたり、ir-transceiverと連携して赤外線リモコンの信号を学習したりする。Ionicでの作成を予定。|
+| [cordova-plugin-ml](https://github.com/mpsamurai/cordova-plugin-ml/)|スマホ上で動作する、neochi-appでの機械学習に使うCordovaプラグイン。Swift、Javaでの作成を予定。|
+| [cordova-plugin-redis](https://github.com/mpsamurai/cordova-plugin-redis/)|スマホ上で動作する、neochi-appでのRedisアクセスに使うCordovaプラグイン。Swift、Javaでの作成を予定。|
 
 
 ## ----以下作成中----
