@@ -19,6 +19,11 @@
 | [cordova-plugin-redis](https://github.com/mpsamurai/cordova-plugin-redis/)|スマホ上で動作する、neochi-appでのRedisアクセスに使うCordovaプラグイン。Swift、Javaでの作成を予定。|
 
 
+## 開発に役立つ情報
+
+* [The Little Redis Book 日本語訳](https://github.com/craftgear/the-little-redis-book)
+
+
 ## ----以下作成中----
 
 
