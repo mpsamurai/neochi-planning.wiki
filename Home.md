@@ -18,6 +18,8 @@
 | [neochi-app](https://github.com/mpsamurai/neochi-app/)|スマホ上で動作する、Neochi Solverコントロール用アプリ。eyeからの画像を表示したり、brainからの学習アルゴリズムを用いてeyeからの画像をもとに寝落ち検出のための機械学習をしたり、ir-transceiverと連携して赤外線リモコンの信号を学習したりする。Ionicでの作成を予定。|
 | [cordova-plugin-ml](https://github.com/mpsamurai/cordova-plugin-ml/)|スマホ上で動作する、neochi-appでの機械学習に使うCordovaプラグイン。Swift、Javaでの作成を予定。|
 | [cordova-plugin-redis](https://github.com/mpsamurai/cordova-plugin-redis/)|スマホ上で動作する、neochi-appでのRedisアクセスに使うCordovaプラグイン。Swift、Javaでの作成を予定。|
+| [neochi-core](https://github.com/mpsamurai/neochi-core)|共通モジュール|
+| [neochi-docker-dev-base](https://github.com/mpsamurai/neochi-docker-dev-base)|開発用Dockerイメージ|
 
 
 ## 開発に役立つ情報
